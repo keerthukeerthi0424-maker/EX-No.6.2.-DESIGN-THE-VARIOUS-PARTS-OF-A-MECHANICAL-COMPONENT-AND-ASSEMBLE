@@ -9,45 +9,34 @@ To Design the various parts of a mechanical component and assemble it using a bo
 2. Windows 10
 3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
-
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
-
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
-
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
-
-## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
-
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
-
-### STEP 3: 
-We place the base model onto the X-Y plane.
-
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
-
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
-
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
-
+### PROCEDURE:
+1. Open Auto desk fusion 360 and create a new part design.
+2. Select the XY plane and click on create sketch.
+3. Use Rectangle tool to draw the rectangular profile of the chair seat.
+4. Apply the required dimension to the rectangle using the dimension tool.
+5. click on finish sketch.
+6. Select the rectangular profile and use the extrude command to give thickness to the seat.
+7. Sketch the top face of the seat and create a new sketch.
+8. Draw the rectangular profiles for the four chair legs and apply the required dimensions.
+9. Finish the sketch and use the extrude command to extend the profiles downward to form the four legs
+10. Select the rear portion of the seat and create a new sketch for the backrest support.
+11. Draw the inclined rectangular profile of the backrest support according to the reference drawing.
+12. Finish the sketch and use Extrude to give thickness to the backrest support.
+13. Use the Fillet command to round the upper edges of the backrest.
+14. Apply the Rectangular Pattern command to create the required repeated features on the backrest support.
+15. Select the side face of the backrest and create a new sketch.
+16. Draw two rectangular profiles at the required positions to create the horizontal connecting bars.
+17. Apply the required dimensions and spacing to the rectangles.
+18. Finish the sketch and use the Extrude command to extend the profiles and join them with the opposite backrest support.
+19. Apply the necessary fillets to the edges for a smooth finish.
+20. Check the final chair model.
 ## INPUT: 
 ![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
 
 ## OUTPUT:
+<img width="582" height="801" alt="Screenshot 2026-12-04 102828" src="https://github.com/user-attachments/assets/09d3aaf6-18e9-412f-8ccb-30b2dea4a060" />
+
+<img width="1070" height="747" alt="Screenshot 2026-12-04 103852" src="https://github.com/user-attachments/assets/ef5b4034-955a-4a68-bd9b-e4b81c0370ec" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
